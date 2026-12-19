@@ -98,6 +98,7 @@ print(tokenizer.decode(outputs[0], skip_special_tokens=True))
   year    = {2026},
   version = {1.0.0},
   url     = {https://github.com}
+  doi = {10.5281/zenodo.25418587}
 }
 ```
-doi = {10.5281/zenodo.25418587}
+
