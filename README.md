@@ -90,7 +90,7 @@ print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 ---
 
 ## Citation
-doi = {10.5281/zenodo.25418587}
+
 ```bibtex
 @software{dotsenko2026ihfm_router,
   author  = {Dotsenko, Yevgen},
@@ -100,3 +100,4 @@ doi = {10.5281/zenodo.25418587}
   url     = {https://github.com}
 }
 ```
+doi = {10.5281/zenodo.25418587}
