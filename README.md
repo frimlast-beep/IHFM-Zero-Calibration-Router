@@ -3,6 +3,7 @@
 [![Zenodo Master Overview](https://shields.io)](https://doi.org)
 [![Paper V](https://shields.io)](https://doi.org)
 [![License: MIT](https://shields.io)](https://opensource.org)
+[![Code DOI](https://zenodo.org)](https://doi.org)
 
 Canonical PyTorch implementation of the autonomous, zero-calibration neural field router **`IHFMGpuUnifiedRouter`** from the **Information-Hydrodynamic Field Model of the Universe (IHFM)** research series by **Dotsenko Yevgen**.
 
@@ -89,7 +90,7 @@ print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 ---
 
 ## Citation
-
+doi = {10.5281/zenodo.25418587},
 ```bibtex
 @software{dotsenko2026ihfm_router,
   author  = {Dotsenko, Yevgen},
