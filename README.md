@@ -21,10 +21,11 @@ The router establishes a direct algebraic projection from the fundamental inform
    Routes multi-step arithmetic and formal logic through full baryonic computation ($0e$, $\Delta k = 0$).
 
 3. **Cached Chiro-Coupled Superfluid Drift ($+1e$):**
+<p align="center">
+  $\vec{J}_{+1e} = \frac{f_{\text{acc}}(\tau)}{D} \left(\vec{v}_{\text{inertial}} + \mathcal{R}_1[\vec{v}_{\text{inertial}}]\right)$
+</p>
+Prevents trajectory collapse during autoregressive generation without repeated GPU memory allocations.
 
-   $$\vec{J}_{+1e} = \frac{f_{\mathrm{acc}}(\tau)}{D} \left(\vec{v}_{\mathrm{inertial}} + \mathcal{R}_1[\vec{v}_{\mathrm{inertial}}]\right)$$
-
- Prevents trajectory collapse during autoregressive generation without repeated GPU memory allocations.
 
 ---
 
